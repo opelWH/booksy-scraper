@@ -1,0 +1,4 @@
+# Krok 1 (booksy_scraper.py) i wersja bez przeglądarki (booksy_dane.py) działają na samej
+# bibliotece standardowej Pythona 3.10+.
+# Krok 2 w widocznej przeglądarce (booksy_dane_przegladarka.py) wymaga Playwright:
+playwright>=1.40
