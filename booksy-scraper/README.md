@@ -219,4 +219,4 @@ Testy działają **bez internetu** (pobieranie stron jest podmienione). Sprawdza
 
 ---
 
-**Autor:** Patryk Olech · AI Automation & GTM Engineer · [inne projekty](https://github.com/patrykolech) · Licencja [MIT](LICENSE)
+**Autor:** Bartosz Olech · AI Automation & GTM Engineer · [inne projekty](https://github.com/opelWH) · Licencja [MIT](LICENSE)
